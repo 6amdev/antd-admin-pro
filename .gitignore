@@ -26,3 +26,9 @@ dist-ssr
 # Environment
 .env.local
 .env.*.local
+
+# Parse Server specific (เพิ่มเข้าไป)
+server/uploads/
+server/logs/
+server/.env
+server/dist/
